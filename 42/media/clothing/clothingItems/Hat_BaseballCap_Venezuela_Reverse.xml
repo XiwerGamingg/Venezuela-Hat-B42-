@@ -1,7 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <clothingItem>
-<m_MaleModel>models_x/Static/Clothes/M_BaseballCap_X</m_MaleModel>
-<m_FemaleModel>models_x/Static/Clothes/F_BaseballCap_X</m_FemaleModel>
+	<m_MaleModel>static\clothes\m_baseballcapreverse</m_MaleModel>
+	<m_FemaleModel>static\clothes\f_baseballcapreverse</m_FemaleModel>
 	<m_GUID>bf44957b-26b6-4e8a-91ce-8ce9fd546777</m_GUID>
 	<m_Static>true</m_Static>
 	<m_AllowRandomHue>false</m_AllowRandomHue>
