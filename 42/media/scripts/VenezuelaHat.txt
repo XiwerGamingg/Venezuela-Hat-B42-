@@ -1,15 +1,16 @@
-    module VenezuelaHat
+module VenezuelaHat
 {
-  imports 
-  {
-      Base
-  }
-    item Hat_BaseballCap_Venezuela 
+    imports
+    {
+        Base
+    }
+
+    item Hat_BaseballCap_Venezuela
     {
         DisplayCategory = Accessory,
         ItemType = Clothing,
         DisplayName = Venezuela Baseball Cap,
-        Weight = 0.5,
+        Weight = 0.2,
         IconsForTexture = BaseballCap_Venezuela,
         BodyLocation = Hat,
         CanHaveHoles = false,
@@ -18,15 +19,18 @@
         ClothingItem = Hat_BaseballCap_Venezuela,
         ClothingItemExtra = VenezuelaHat.Hat_BaseballCap_Venezuela_Reverse,
         ClothingItemExtraOption = ReverseCap,
-        Insulation = 0.1,
-        Tags = base:isfirefuel;base:isfiretinder,
+        Insulation = 0.25,
+        ConditionMax = 10,
+        ConditionLowerChanceOneIn = 20,
+        FabricType = Cotton,
     }
-    item Hat_BaseballCap_Venezuela _Reverse
+
+    item Hat_BaseballCap_Venezuela_Reverse
     {
         DisplayCategory = Accessory,
         ItemType = Clothing,
         DisplayName = Venezuela Baseball Cap,
-        Weight = 0.5,
+        Weight = 0.2,
         IconsForTexture = BaseballCap_Venezuela,
         BodyLocation = Hat,
         CanHaveHoles = false,
@@ -35,7 +39,9 @@
         ClothingItem = Hat_BaseballCap_Venezuela_Reverse,
         ClothingItemExtra = VenezuelaHat.Hat_BaseballCap_Venezuela,
         ClothingItemExtraOption = ForwardCap,
-        Insulation = 0.1,
-        Tags = base:isfirefuel;base:isfiretinder,
+        Insulation = 0.25,
+        ConditionMax = 10,
+        ConditionLowerChanceOneIn = 20,
+        FabricType = Cotton,
     }
 }
