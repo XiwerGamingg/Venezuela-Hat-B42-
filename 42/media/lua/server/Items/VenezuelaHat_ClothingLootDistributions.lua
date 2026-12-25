@@ -1,7 +1,10 @@
-require 'Items/ProceduralDistributions'
---DBS Hat Distros
-table.insert(ProceduralDistributions.list.ArmySurplusOutfit.items, "VenezuelaHat.Hat_BaseballCap_Venezuela");
-table.insert(ProceduralDistributions.list.ArmySurplusOutfit.items, 2);
+local function addItem(distName, itemName, weight)
+    local dist = ProceduralDistributions.list[distName]
+    if dist and dist.items then
+        table.insert(dist.items, itemName)
+        table.insert(dist.items, weight)
+    end
+end
 
-table.insert(ProceduralDistributions.list.ArmySurplusHeadwear.items, "VenezuelaHat.Hat_BaseballCap_Venezuela");
-table.insert(ProceduralDistributions.list.ArmySurplusHeadwear.items, 2);
+addItem("ArmySurplusOutfit", "VenezuelaHat.Hat_BaseballCap_Venezuela", 2)
+addItem("ArmySurplusHeadwear", "VenezuelaHat.Hat_BaseballCap_Venezuela", 2)
