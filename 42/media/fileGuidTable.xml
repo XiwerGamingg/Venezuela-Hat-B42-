@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fileGuidTable>
+	<files>
+		<path>media/clothing/clothingItems/Hat_BaseballCap_Venezuela.xml</path>
+		<guid>3cf3c17f-65fb-43ac-8a1b-979b19e06a23</guid>
+	</files>
+	<files>
+		<path>media/clothing/clothingItems/Hat_BaseballCap_Venezuela_Reverse.xml</path>
+		<guid>bf44957b-26b6-4e8a-91ce-8ce9fd546777</guid>
+	</files>
+</fileGuidTable>
